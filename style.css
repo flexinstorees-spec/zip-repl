@@ -206,6 +206,24 @@ body {
     margin: 0 auto 30px auto;
 }
 
+.hero-image-wrapper {
+    max-width: 520px;
+    margin: 0 auto 35px auto;
+}
+
+.hero-product-image {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    filter: drop-shadow(0 12px 40px rgba(0,0,0,0.15));
+    transition: transform 0.3s ease;
+}
+
+.hero-product-image:hover {
+    transform: scale(1.02);
+}
+
 .play-overlay {
     position: absolute;
     top: 0;
