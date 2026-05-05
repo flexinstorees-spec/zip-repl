@@ -2311,21 +2311,7 @@ html {
 }
 
 .step-number {
-    position: absolute;
-    top: -18px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 36px;
-    height: 36px;
-    background: linear-gradient(135deg, #8B5CF6 0%, #A855F7 100%);
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 700;
-    font-size: 1rem;
-    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+    display: none;
 }
 
 .step-icon {
