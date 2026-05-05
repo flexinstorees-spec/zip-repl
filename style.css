@@ -98,7 +98,7 @@ body {
 .hero {
     background: white;
     color: var(--dark-gray);
-    padding: 80px 0;
+    padding: 50px 0;
     text-align: center;
     position: relative;
     overflow: hidden;
@@ -335,14 +335,14 @@ body {
 }
 
 section {
-    padding: 80px 0;
+    padding: 50px 0;
 }
 
 .section-title {
     text-align: center;
     font-size: 2.75rem;
     font-weight: 800;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
     color: #1a1a1a;
     position: relative;
     letter-spacing: -1px;
@@ -363,7 +363,7 @@ section {
 /* O Que Você Vai Receber */
 .what-you-get {
     background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
-    padding: 100px 0;
+    padding: 50px 0;
 }
 
 .benefits-grid {
@@ -441,7 +441,7 @@ section {
 
 /* Benefícios Exclusivos */
 .exclusive-benefits {
-    padding: 100px 0;
+    padding: 50px 0;
     background: #ffffff;
 }
 
@@ -2123,7 +2123,7 @@ html {
 /* Seção de Dores */
 .pain-section {
     background: #ffffff;
-    padding: 90px 0;
+    padding: 50px 0;
     position: relative;
     overflow: hidden;
 }
@@ -2210,7 +2210,7 @@ html {
 /* Seção de Transformação */
 .transformation-section {
     background: #ffffff;
-    padding: 90px 0;
+    padding: 50px 0;
     position: relative;
     overflow: hidden;
 }
@@ -2301,7 +2301,7 @@ html {
 /* Como Funciona */
 .how-it-works {
     background: white;
-    padding: 80px 0;
+    padding: 50px 0;
 }
 
 .steps-grid {
@@ -2368,7 +2368,7 @@ html {
 /* CTA Final */
 .final-cta-section {
     background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-    padding: 80px 0;
+    padding: 50px 0;
     text-align: center;
 }
 
