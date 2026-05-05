@@ -2101,3 +2101,221 @@ html {
         font-size: 1.8rem;
     }
 }
+
+/* Seção de Dores */
+.pain-section {
+    background: linear-gradient(135deg, #fff1f2 0%, #fff 100%);
+    padding: 80px 0;
+}
+
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.pain-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(220, 38, 38, 0.08);
+    border-left: 4px solid #EF4444;
+    font-size: 1rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.pain-icon {
+    font-size: 1.4rem;
+    color: #EF4444;
+    flex-shrink: 0;
+}
+
+/* Seção de Transformação */
+.transformation-section {
+    background: linear-gradient(135deg, #ecfdf5 0%, #fff 100%);
+    padding: 80px 0;
+}
+
+.transformation-title {
+    color: #1a1a1a;
+}
+
+.transformation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.transformation-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(16, 185, 129, 0.1);
+    border-left: 4px solid #10B981;
+    font-size: 1rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.transformation-icon {
+    font-size: 1.4rem;
+    color: #10B981;
+    flex-shrink: 0;
+}
+
+/* Como Funciona */
+.how-it-works {
+    background: white;
+    padding: 80px 0;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.step-card {
+    text-align: center;
+    padding: 40px 30px;
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid rgba(0,0,0,0.06);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.step-number {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #8B5CF6 0%, #A855F7 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+}
+
+.step-icon {
+    font-size: 2.2rem;
+    color: white;
+    margin: 10px auto 20px;
+    background: linear-gradient(135deg, #8B5CF6 0%, #A855F7 100%);
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.35);
+}
+
+.step-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.step-card p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* CTA Final */
+.final-cta-section {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.final-cta-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.final-cta-sub {
+    font-size: 1.3rem;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 35px;
+}
+
+.final-cta-btn {
+    font-size: 1.3rem;
+    padding: 20px 50px;
+    margin-bottom: 30px;
+}
+
+.delivery-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+}
+
+.delivery-info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.delivery-info i {
+    color: #10B981;
+}
+
+@media (max-width: 768px) {
+    .pain-grid,
+    .transformation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .final-cta-title {
+        font-size: 1.8rem;
+    }
+
+    .final-cta-sub {
+        font-size: 1.1rem;
+    }
+
+    .delivery-info {
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+}

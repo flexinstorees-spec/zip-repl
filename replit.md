@@ -1,6 +1,6 @@
-# Overview
+# +350 Dinâmicas de Inglês
 
-This project is a modern, high-conversion sales landing page for "70 Dinâmicas de Yoga" (70 Yoga Dynamics). The landing page is designed to sell educational yoga materials to yoga instructors, practitioners, and wellness professionals in Brazil. It features a complete sales funnel with urgency banners, product benefits, pricing plans, testimonials, and author credentials. The page is built using vanilla web technologies without any frameworks, focusing on conversion optimization and responsive design.
+Sales landing page for "+350 Dinâmicas de Inglês" — a digital product targeting English teachers in Brazil, offering 350 ready-to-use classroom activities.
 
 # User Preferences
 
@@ -10,64 +10,51 @@ Preferred communication style: Simple, everyday language.
 
 ## Frontend Architecture
 - **Pure HTML/CSS/JavaScript**: Single-page application built with vanilla web technologies
-- **No Framework Dependencies**: Deliberately avoids React, Vue, Angular, or other frameworks for simplicity
-- **Three-File Structure**: Clean separation with index.html, style.css, and script.js
-- **Mobile-First Responsive Design**: Uses CSS Grid and Flexbox for responsive layouts
-- **Component-Based Styling**: Modular CSS classes for reusable UI components
+- **No Framework Dependencies**: Deliberately avoids React, Vue, Angular, or other frameworks
+- **Three-File Structure**: index.html, style.css, script.js
+- **Mobile-First Responsive Design**: CSS Grid and Flexbox
 
 ## Design System
-- **CSS Custom Properties**: Root-level color variables for consistent theming (yoga-themed colors: purple, lavender, sage green)
-- **Animation Framework**: Custom keyframe animations (fadeInUp, pulse, bounce) for enhanced UX
-- **Typography**: Inter font family from Google Fonts for modern readability
-- **Icon System**: Font Awesome 6.0 for consistent iconography
+- **CSS Custom Properties**: Root-level color variables (purple, green, etc.)
+- **Color Palette**: Primary purple #8B5CF6, primary green #10B981, accent lavender #C084FC
+- **Typography**: Inter font via Google Fonts
+- **Icons**: Font Awesome 6.0
 
-## Color Palette (Yoga Theme - Vibrant Edition)
-- Primary Purple: #8B5CF6 (vibrant violet)
-- Yoga Purple: #A855F7 (bright purple)
-- Yoga Lavender: #C084FC (vivid lavender)
-- Primary Green: #10B981 (emerald)
-- Yoga Sage: #34D399 (bright mint)
-- Yoga Coral: #FB7185 (coral pink)
-- Yoga Gold: #FBBF24 (golden yellow)
-- Urgency Red: #EF4444 (bright red)
-- Urgency Orange: #F97316 (vivid orange)
+## Page Sections (top to bottom)
+1. Urgency banner (dynamic date)
+2. Hero — title + video embed (PandaVideo) + CTA
+3. Pain section — 5 teacher pain points
+4. Transformation section — 5 positive outcomes
+5. O Que Você Vai Receber — 4 benefit cards
+6. Como Funciona — 3-step process
+7. Bônus — Flashcards, Músicas Interativas, Desenhos Educativos
+8. Pricing — Básico R$10,00 / Premium R$19,90 (was R$97)
+9. Testimonials — 3 English teacher testimonials
+10. FAQ — 5 questions
+11. Guarantee — 7-day money-back
+12. Final CTA + delivery info
+13. Footer
 
 ## Interactive Features
-- **Smooth Scrolling**: JavaScript-powered smooth navigation to pricing sections
-- **FAQ Toggle System**: Expandable/collapsible FAQ items with JavaScript state management
-- **Countdown Timer**: Real-time countdown timer to create urgency
-- **Conversion Optimization**: Multiple CTA buttons strategically placed throughout the page
+- Countdown timer on pricing section
+- FAQ accordion
+- Popup upgrade when user clicks Plano Básico
+- Social proof notifications (bottom-left popups)
+- Smooth scroll to plans
 
-## Content Structure
-- **Hero Section**: Primary value proposition with "70 Dinâmicas de Yoga" call-to-action
-- **Benefits Grid**: Card-based layout showcasing yoga practice features
-- **Bonus Section**: Yoga-related bonuses (Certificate, Meditation Guide, Pranayamas)
-- **Pricing Plans**: Tiered pricing structure with highlighted "most popular" option
-- **Social Proof**: Testimonials from yoga instructors and practitioners
-- **Author Authority**: Credentials of yoga instructor/author
-- **FAQ**: Common questions about yoga dynamics material
+## External Dependencies
+- Font Awesome 6.0 (cdnjs)
+- Google Fonts (Inter)
+- PandaVideo embed (hero video)
+- Utmify pixel + UTM scripts
 
-# External Dependencies
+# Run & Operate
 
-## Content Delivery Networks (CDNs)
-- **Font Awesome 6.0**: Icon library hosted on cdnjs.cloudflare.com
-- **Google Fonts**: Inter font family for typography
-- **External Assets**: References to pasted content files for requirements and specifications
+No build step. Open `index.html` directly or serve via any static server.
+The "Server" workflow serves the files.
 
-## Third-Party Services
-- **Payment Processing**: Prepared for integration with Brazilian payment gateways (implementation pending)
+# Gotchas
 
-# Recent Changes
-
-- **December 2025**: Matched design with dinamicasincriveis.shop reference site
-  - Changed urgency banner (top ribbon) from purple/pink gradient to green gradient (#10B981 to #34D399 to #6EE7B7)
-  - Added dynamic current date display in urgency banner (e.g., "DESCONTO SÓ HOJE 01/12/2025")
-  - Added no-cache headers to server for proper browser refresh
-  - Buttons remain green as per reference site
-
-- **November 2025**: Adapted page from English teaching dynamics to 70 Yoga Dynamics
-  - Updated all content, titles, and descriptions for yoga theme
-  - Changed color scheme to calming yoga colors (purple, lavender, sage green)
-  - Updated bonuses to yoga-related items (Certificate, Meditation Guide, Pranayamas)
-  - Adapted testimonials for yoga instructors and practitioners
-  - Updated FAQ for yoga-specific questions
+- The video iframe src points to a PandaVideo embed — update the video ID when changing the sales video
+- Bonus images (certificado-bonus.jpg, meditacao-bonus.jpg, pranayamas-bonus.jpg) are local files — replace with English-themed images when available
+- Payment links on CTA buttons are currently `href="#"` — replace with actual checkout URLs before going live
