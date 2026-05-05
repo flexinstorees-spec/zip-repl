@@ -2314,6 +2314,12 @@ html {
     display: none;
 }
 
+.step-icon i {
+    font-size: 2rem;
+    color: white;
+    line-height: 1;
+}
+
 .step-icon {
     font-size: 2.2rem;
     color: white;
